@@ -3,7 +3,7 @@ name: PDND Ruby Client
 applicationSuite: PDNDClient
 url: https://github.com/isprambiente/pdnd-ruby-client.git
 landingURL: https://github.com/isprambiente/pdnd-ruby-client
-softwareVersion: 1.0
+softwareVersion: 1.0.1
 releaseDate: 2026-07-27
 platforms:
   - web

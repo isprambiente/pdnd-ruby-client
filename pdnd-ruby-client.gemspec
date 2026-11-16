@@ -36,9 +36,9 @@ Gem::Specification.new do |spec|
   spec.executables = tracked_files.grep(%r{\Abin/}) { |f| File.basename(f) }
   spec.require_paths = ['lib']
 
-  spec.add_dependency 'dotenv', '~> 3.1'
-  spec.add_dependency 'faraday', '~> 2.13'
-  spec.add_dependency 'json', '~> 2.0'
-  spec.add_dependency 'jwt', '~> 3.1'
-  spec.add_dependency 'net-http', '~> 0.3', '>= 0.3.2'
+  spec.add_dependency 'dotenv', '~> 3.2.0'
+  spec.add_dependency 'faraday', '~> 2.15.1'
+  spec.add_dependency 'json', '~> 3.1.0'
+  spec.add_dependency 'jwt', '~> 3.3.0'
+  spec.add_dependency 'net-http', '~> 0.3', '>= 0.10.0'
 end
