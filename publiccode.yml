@@ -4,7 +4,7 @@ applicationSuite: PDNDClient
 url: https://github.com/isprambiente/pdnd-ruby-client.git
 landingURL: https://github.com/isprambiente/pdnd-ruby-client
 softwareVersion: 1.0.1
-releaseDate: 2026-07-27
+releaseDate: 2026-12-22
 platforms:
   - web
   - windows
