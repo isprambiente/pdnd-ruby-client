@@ -1,7 +1,7 @@
 PATH
   remote: .
   specs:
-    pdnd-ruby-client (1.0.0)
+    pdnd-ruby-client (1.0.1)
       dotenv (~> 3.2.0)
       faraday (~> 2.15.1)
       json (~> 3.1.0)
@@ -263,7 +263,7 @@ CHECKSUMS
   openssl (4.1.0) sha256=b5e2d34361ff57a5d8d66ca998da106c07810af57c95b840a470edd65bf2f207
   parallel (2.3.0) sha256=f75a3e904101ce6a1ccb6b8dc800cbafd42166d83330192438dcf29395167a6f
   parser (3.3.14.0) sha256=62f8f76af7b919425ee2d811880e9dcb8011ab40bfd59970dfb583141697e58f
-  pdnd-ruby-client (1.0.0)
+  pdnd-ruby-client (1.0.1)
   pp (0.6.4) sha256=dfcb0fce700c41456265922884f9fe195d7fbb0674a3578e6c0f69588e82b570
   prettyprint (0.2.1) sha256=d555d57ea6d7cf001d4774b693546a6bd88bec1e778ddffb5c60b68ceec4b7d4
   prism (2.3.0) sha256=1a12f07cfc8627ae13036759d3b02347752badaadd596a2e98b88d12f38d3ad3
