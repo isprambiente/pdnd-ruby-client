@@ -1,5 +1,13 @@
 # Changelog
 
+## [v1.0.1](https://github.com/isprambiente/pdnd-ruby-client/tree/v1.0.1) (2026-12-22)
+
+[Full Changelog](https://github.com/isprambiente/pdnd-ruby-client/compare/v1.0.1...v1.0.1)
+
+## [v1.0.1](https://github.com/isprambiente/pdnd-ruby-client/tree/v1.0.1) (2026-12-22)
+
+[Full Changelog](https://github.com/isprambiente/pdnd-ruby-client/compare/v1.0.0...v1.0.1)
+
 ## [v1.0.0](https://github.com/isprambiente/pdnd-ruby-client/tree/v1.0.0) (2026-07-27)
 
 [Full Changelog](https://github.com/isprambiente/pdnd-ruby-client/compare/v0.1.15...v1.0.0)
